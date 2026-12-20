@@ -31,7 +31,7 @@ jobs:
           host: 20.74.135.15
           username: azureuser
           key: ${{ secrets.AZURE_SSH_KEY }}
-          fingerprint: "SHA256:ZV6p6J+Ll4XUEZhvlRfYD1tAllB/CkUpTbKHVVxS0cU"
+          fingerprint: "SHA256:ZAWkM2+fuSkcCRmq2NtOqWBKjGzATudj7cUyyE4pyKw"
           script: |
             set -e
             sudo docker pull bilal1096/myapp:latest
